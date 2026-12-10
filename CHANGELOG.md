@@ -1,5 +1,15 @@
 # Changelog
 
+## [v1.4.1] - 2026-12-10
+
+> 2 commits | 3 files changed | 1 contributors
+
+### 🔧 Chores
+- **release:** bump version to 1.4.1 (a8e5809)
+
+### 📝 Other Changes
+- Add check file fix-w2 (680d2b0)
+
 ## [v1.4.0] - 2026-12-10
 
 > 14 commits | 5 files changed | 2 contributors
