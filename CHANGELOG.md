@@ -1,5 +1,16 @@
 # Changelog
 
+## [v1.6.0] - 2026-12-10
+
+> 2 commits | 3 files changed | 2 contributors
+
+### ✨ Features
+- seventeen (2c73794)
+  - Files: `work.txt`
+
+### 🔧 Chores
+- bump version to 1.6.0 (6f14806)
+
 ## [v1.5.0] - 2026-12-10
 
 > 2 commits | 3 files changed | 2 contributors
