@@ -1,5 +1,26 @@
 # Changelog
 
+## [v1.5.0] - 2026-12-10
+
+> 2 commits | 3 files changed | 2 contributors
+
+### ✨ Features
+- sixteen (c1eb453)
+  - Files: `work.txt`
+
+### 🔧 Chores
+- **release:** bump version to 1.5.0 (8df73c1)
+
+## [v1.4.2] - 2026-12-10
+
+> 2 commits | 3 files changed | 1 contributors
+
+### 🔧 Chores
+- **release:** bump version to 1.4.2 (3cc1704)
+
+### 📝 Other Changes
+- Add check file fix-w3 (3343dfc)
+
 ## [v1.4.1] - 2026-12-10
 
 > 2 commits | 3 files changed | 1 contributors
