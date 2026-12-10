@@ -5,3 +5,5 @@ audit log
 search
 export
 settings
+invoices
+refunds
