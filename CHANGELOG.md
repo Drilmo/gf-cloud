@@ -1,5 +1,16 @@
 # Changelog
 
+## [v1.6.1] - 2026-12-10
+
+> 3 commits | 3 files changed | 1 contributors
+
+### 🔧 Chores
+- **release:** bump version to 1.6.1 (f4a9997)
+- **release:** bump version to 1.5.1 (d0cd945)
+
+### 📝 Other Changes
+- Add check file fix-w4 (247496f)
+
 ## [v1.6.0] - 2026-12-10
 
 > 2 commits | 3 files changed | 2 contributors
