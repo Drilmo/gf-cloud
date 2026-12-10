@@ -1,0 +1,38 @@
+# Changelog
+
+## [v1.4.0] - 2026-12-10
+
+> 14 commits | 5 files changed | 2 contributors
+
+### ✨ Features
+- reports (720bcaa)
+  - Files: `src.txt`
+- webhooks (eaf3cc9)
+  - Files: `src.txt`
+- coupons (07f137e)
+  - Files: `src.txt`
+- refunds (c204689)
+  - Files: `src.txt`
+- invoices (f836a88)
+  - Files: `src.txt`
+- settings (6c2ed08)
+  - Files: `src.txt`
+- export (1226410)
+  - Files: `src.txt`
+- search (5599d50)
+  - Files: `src.txt`
+- audit log (39a6d99)
+  - Files: `src.txt`
+- roles (336525f)
+  - Files: `src.txt`
+- users list (33655fa)
+  - Files: `src.txt`
+
+### 🐛 Bug Fixes
+- late fix (3b3111b)
+
+### 🔧 Chores
+- **release:** bump version to 1.4.0 (8a35ced)
+
+### 📝 Other Changes
+- Add check file fix-w1 (abb59d5)

@@ -1,1 +1,12 @@
 health
+users list
+roles
+audit log
+search
+export
+settings
+invoices
+refunds
+coupons
+webhooks
+reports
